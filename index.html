@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> Seattle Music Festival!</title>
+        <meta charset="utf-8">
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <div id="container">
+            <header id="topbar">
+            <h1> Bands Wanted!</h1>
+                <div>
+                    <h2> Interested In Performing In An All Day Fest?</h2>
+                    <p> Hosted by: Seattle Area Punk Shows @Gas Works Seattle</p>
+                    <h4>how to be approved</h4>
+                    <ul>
+                        <li> DONT be a bigot </li>
+                        <li> DIY or die (no ai 'artwork') </li>
+                        <li> any bands from any area are welcome! </li>
+                    </ul>
+                </div>
+            </header>
+            <nav id="sidebar">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHyxl3szo_Buvfo5-eRoukEl80ilBJcunvkA&s" alt=" skeleton with flowers surrounding, eating a cop, titled 'Seattle Area Punk Shows, flowers spelling out acab, est.2017'" width="500" height="500">
+            </nav>
+        <main id="content">
+            <h3>Enter Your Band's Information Below!</h3>
+                <p>We'll send you a schedule and you can choose your time in the preferred bracket</p>
+            <div>
+                <form action="https://script.google.com/macros/s/AKfycbz6cewkwC6P68-qotOokhBb_v1Zxr3aozRItX-rFramd4p_7R3XzwHLj7o1mN-6Okez/exec" method="post">
+                    <label for="bname">Band Name:</label><br>
+                    <input type="text" id="bname" name="bname" placeholder="Type here" required><br>
+                    <label for="bnumber">How many members?</label><br>
+                    <input type="number" id="bnumber" name="bnumber"><br>
+                    <label for="email" >We will contact you with more info.</label><br>
+                    <input type="email" name="contact" id="email" placeholder="Enter Your Email" required><br>
+                    <label for="genre"> Choose Your Genre </label>
+                    <select id="genre" name="genre">
+                        <option>Grind</option>
+                        <option>HardCore</option>
+                        <option>ElectroniCore</option>
+                        <option>MetalCore</option>
+                        <option>Sasscore</option>
+                    </select>
+                    <p class="Availibility">Availibility</p>
+                    <input type="radio" id="day" name="time" value="Daytime">
+                    <label for="day">Daytime 10am-4pm</label><br>
+                    <input type="radio" id="night" name="time" value="Nighttime">
+                    <label for="night">Nighttime 4pm-10pm</label><br>
+                    <button type="submit">Send it</button>
+                </form>
+            </div>
+        </main>   
+        </div>
+    </body>
+</html>
